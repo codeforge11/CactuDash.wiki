@@ -1,5 +1,3 @@
-# Prerequisites
-
 **CPU:** Any x86-64 or ARM compatible processor
 
 **RAM:** 1 GiB capacity
