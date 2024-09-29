@@ -15,3 +15,5 @@
 | Raspberry Pi Zero W |   ✅   |
 | Raspberry Pi Zero   |   ❌   |
 | Raspberry Pi Pico   |   ❌   |
+
+After you have made sure that you have supported Rpi go to [Installation](https://github.com/codeforge11/CactuDash/wiki/Installation)
