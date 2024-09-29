@@ -1,6 +1,6 @@
 **CPU:** Any x86-64 or ARM compatible processor
 
-**RAM:** 1 GiB capacity
+**RAM:** 500 MiB capacity
 
 **Disk:** minimum 1 GiB free disk space
 
