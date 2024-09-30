@@ -15,4 +15,4 @@ After that just type "http://[ip_of_your_device]:3030" in favorite web browser.
 On the login page, use the following credentials:
 
 - **Login:** `admin`
-- **Password:** `CactuDash2023`
+- **Password:** `CactuDash`
