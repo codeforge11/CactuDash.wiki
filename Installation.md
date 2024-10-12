@@ -1,4 +1,4 @@
- ### **Before installing the latest version of CactuDash, make sure that the device you want to install it on has a supported architecture and system [here](https://github.com/codeforge11/CactuDash/wiki/prerequisities).**
+ ### **Before installing the latest version of CactuDash, make sure that the device you want to install it on has a supported architecture and system [here](https://github.com/codeforge11/CactuDash/wiki/prerequisites).**
 
 
  If your hardware meets the specific requirements, please use the commands below to install CactuDash.
