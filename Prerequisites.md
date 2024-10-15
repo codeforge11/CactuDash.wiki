@@ -1,4 +1,4 @@
-**CPU:** Any x86-64 or ARM compatible processor
+**CPU:** Any x86-64, ARM, or 32-bit compatible processor
 
 **RAM:** 500 MiB capacity
 
