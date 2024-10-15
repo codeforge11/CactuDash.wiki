@@ -16,8 +16,9 @@
 
 ## Supported Operating Systems
 
-| OS                   | Status |
-|----------------------|:------:|
-| Debian/Ubuntu Based  |   ✅   |
-| Red Hat/Fedora Based |   ✅   |
-| Windows              |   ❌   |
+| OS              | Status |
+|-----------------|:------:|
+| Debian/Ubuntu   |   ✅   |
+| Raspbian        |   ✅   |
+| Red Hat/Fedora  |   ✅   |
+| Windows         |   ❌   |
