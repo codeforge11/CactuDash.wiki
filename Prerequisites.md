@@ -11,8 +11,8 @@
 |----------------|:------:|
 | x86-64/AMD64   |   ✅   |
 | ARM/aarch64    |   ✅   |
-| x86            |   ✅   |
-| ARMv7/aarch32  |   ✅   |
+| x86            |   ❌   |
+| ARMv7/aarch32  |   ❌   |
 
 ## Supported Operating Systems
 
