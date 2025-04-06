@@ -2,7 +2,7 @@
 
 **RAM:** 500 MiB capacity
 
-**Disk:** minimum 10 GiB free disk space
+**Disk:** minimum 2 GiB free disk space
 
 
 ## Supported architectures
