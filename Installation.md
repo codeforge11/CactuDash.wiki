@@ -9,7 +9,7 @@
 
 After that just type "http://[your_device_ip]:3030" in favorite web browser.
 
-On the login page, use your Linux user credentials. For example:
+On the login page, use your Linux root user credentials. For example:
 
 - **Login:** `root`
 - **Password:** `rootpasswd`
