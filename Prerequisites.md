@@ -1,8 +1,8 @@
 **CPU:** Any x86-64, ARM64 or 64-bit compatible processor
 
-**RAM:** 500 MiB capacity
+**RAM:** 100 MiB capacity
 
-**Disk:** minimum 2 GiB free disk space
+**Disk:** minimum 50 MiB free disk space
 
 
 ## Supported architectures
