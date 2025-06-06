@@ -18,7 +18,7 @@
 
 | OS              | Status |
 |-----------------|:------:|
-| Arch            |   ✅   |
+| Arch Linux      |   ✅   |
 | Debian/Ubuntu   |   ✅   |
 | Raspbian        |   ✅   |
 | Red Hat/Fedora  |   ✅   |
