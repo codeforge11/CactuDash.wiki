@@ -4,7 +4,7 @@
  If your hardware meets the specific requirements, please use the commands below to install CactuDash.
 
  ```bash
-    wget -O - https://raw.githubusercontent.com/codeforge11/CactuDash/master/install | sudo bash
+    wget -O - https://raw.githubusercontent.com/codeforge11/CactuDash/master/install.sh | sudo bash
 ```
 
 After that just type "http://[your_device_ip]:3030" in favorite web browser.
