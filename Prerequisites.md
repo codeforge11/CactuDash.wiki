@@ -18,8 +18,9 @@
 
 | OS              | Status |
 |-----------------|:------:|
-| Arch Linux      |   ✅   |
+| Arch Linux       |   ✅   |
 | Debian/Ubuntu   |   ✅   |
 | Raspbian        |   ✅   |
 | Red Hat/Fedora  |   ✅   |
 | Windows         |   ❌   |
+| BSD similar | ❌ |
